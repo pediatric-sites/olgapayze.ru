@@ -8,6 +8,8 @@
 
 - [Главная страница сайта](https://olgapayze.ru/): краткие сведения о враче, места работы, научные публикации, патенты, профили на других платформах, контакты
 - [English version of the site](https://olgapayze.ru/en/): the same information in English (Olga Payze, Pediatric Surgeon and Pediatric Urologist-Andrologist, Ulyanovsk, Russia)
+- [Политика обработки персональных данных](https://olgapayze.ru/privacy/): какие данные обрабатываются на сайте и при переписке по почте, цели, сроки, права субъектов персональных данных
+- [Privacy Policy (English)](https://olgapayze.ru/en/privacy/): personal data processing policy for olgapayze.ru
 
 ## Места работы
 

@@ -14,4 +14,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://olgapayze.ru/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://olgapayze.ru/"/>
   </url>
+  <url>
+    <loc>https://olgapayze.ru/privacy/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://olgapayze.ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://olgapayze.ru/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://olgapayze.ru/privacy/"/>
+  </url>
+  <url>
+    <loc>https://olgapayze.ru/en/privacy/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://olgapayze.ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://olgapayze.ru/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://olgapayze.ru/privacy/"/>
+  </url>
 </urlset>
