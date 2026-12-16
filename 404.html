@@ -1,19 +1,41 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Страница не найдена — Пайзе Ольга Николаевна</title>
-  <meta name="robots" content="noindex, follow">
-  <meta name="theme-color" content="#f4f9fc">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="stylesheet" href="/styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Страница не найдена — Пайзе Ольга Николаевна</title>
+<meta name="robots" content="noindex, follow">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#f7fbfe,#e7f3f8);color:#1d3b52;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding:28px;overflow:hidden}
+.blob{position:fixed;border-radius:50%;filter:blur(2px);opacity:.55;animation:drift 9s ease-in-out infinite}
+.b1{width:280px;height:280px;background:#cfeaf4;right:-60px;top:40px}
+.b2{width:180px;height:180px;background:#d9f3ea;left:-40px;bottom:30px;animation-delay:-3s}
+main{position:relative;width:min(920px,100%);display:grid;grid-template-columns:240px 1fr;gap:42px;align-items:center}
+.photo{width:220px;height:220px;margin:auto;border-radius:50%;padding:8px;background:#fff;box-shadow:0 16px 40px rgba(40,90,120,.12);animation:float 5s ease-in-out infinite}
+.photo img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
+.code{font-size:78px;line-height:.9;font-weight:750;color:#2f6f8f;animation:rise .8s ease both}
+h1{margin:8px 0 12px;font-size:34px;animation:rise .8s .12s ease both}
+p{margin:0 0 22px;color:#4d6b7c;animation:rise .8s .22s ease both}
+a.btn{display:inline-flex;padding:12px 20px;border-radius:999px;background:#2f6f8f;color:#fff;text-decoration:none;font-weight:650;animation:rise .8s .32s ease both}
+@keyframes float{50%{transform:translateY(-8px)}}
+@keyframes drift{50%{transform:translate(18px,-16px)}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (max-width:740px){main{grid-template-columns:1fr;text-align:center}.photo{width:180px;height:180px}.code{font-size:64px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
 </head>
 <body>
-  <main id="main" class="wrap section">
+<span class="blob b1" aria-hidden="true"></span>
+<span class="blob b2" aria-hidden="true"></span>
+<main>
+  <div class="photo"><img src="/photo.webp" width="220" height="220" alt="Пайзе Ольга Николаевна"></div>
+  <div>
+    <div class="code">404</div>
     <h1>Страница не найдена</h1>
-    <p>Такой страницы нет. Все сведения собраны на <a href="/">главной странице сайта</a>.</p>
-  </main>
+    <p>Такой страницы нет. Все сведения собраны на главной странице сайта.</p>
+    <a class="btn" href="https://olgapayze.ru/">На главную</a>
+  </div>
+</main>
 </body>
 </html>
