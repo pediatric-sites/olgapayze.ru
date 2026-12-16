@@ -37,5 +37,23 @@ a.btn{display:inline-flex;padding:12px 20px;border-radius:999px;background:#2f6f
     <a class="btn" href="https://olgapayze.ru/">На главную</a>
   </div>
 </main>
+
+<script>
+(function(){
+  var path = location.pathname;
+  if (path === "/en" || path.indexOf("/en/") === 0) {
+    document.documentElement.lang = "en";
+    document.title = 'Page not found — Olga Payze';
+    var h = document.querySelector("h1");
+    var p = document.querySelector("p");
+    var a = document.querySelector("a.btn");
+    var img = document.querySelector("img");
+    if (h) h.textContent = 'Page not found';
+    if (p) p.textContent = 'This page does not exist. All information is on the home page.';
+    if (a) { a.textContent = 'Home'; a.href = 'https://olgapayze.ru/en/'; }
+    if (img) img.alt = 'Olga Payze';
+  }
+})();
+</script>
 </body>
 </html>
